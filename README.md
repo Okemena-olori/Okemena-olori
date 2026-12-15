@@ -14,7 +14,7 @@ I bring experience across customer service, aviation, project management, and bu
 
 | Project | Description | Tools |
 |---|---|---|
-| [One Missed Bus](https://drive.google.com/drive/folders/16Ng_2DoF9RtPS57fNdaARPHNJxDwwk6i?usp=drive_link) | A human-centred visual story exploring the experience of missing a bus. | Flourish, Canva, Excel |
+| [The Cost of One Missed Bus](https://drive.google.com/drive/folders/16Ng_2DoF9RtPS57fNdaARPHNJxDwwk6i?usp=drive_link) | A human-centred visual story exploring the experience of missing a bus. | Flourish, Canva, Excel |
 | [John Snow Cholera Map Redesign](https://drive.google.com/drive/folders/1V9OnfJF1ypy4d1rFMo8xV7nadrCEq0_z?usp=drive_link) | An interactive redesign of the historic cholera map. | Excel, Flourish |
 | [Powering Africa](https://drive.google.com/drive/folders/1KlhqEMORCvwH7hXDbKYAQadDUdQyt1Jp?usp=drive_link) | An infographic exploring electricity access and renewable energy across Africa. | Canva, Excel |
 | [Who Powers the Future](https://who-powers-the-future.vercel.app/) | A scrollytelling project exploring AI-driven electricity demand and Ontario's energy future. | Flourish, Excel, JavaScript |
