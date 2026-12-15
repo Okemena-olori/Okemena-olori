@@ -4,7 +4,7 @@
 
 Master of Business Analytics and Artificial Intelligence student at Ontario Tech University, exploring how data, AI, and technology can transform business challenges into meaningful insights and practical solutions.
 
-[![PORTFOLIO](https://img.shields.io/badge/PORTFOLIO-A58B75?style=for-the-badge)](https://okemena-olori.github.io/) [![LINKEDIN](https://img.shields.io/badge/LINKEDIN-22201D?style=for-the-badge)](https://www.linkedin.com/in/okemena-olori/) [![EMAIL](https://img.shields.io/badge/EMAIL-F7F4EF?style=for-the-badge&labelColor=F7F4EF&color=F7F4EF)](mailto:oloriomena@gmail.com)
+[![PORTFOLIO](https://img.shields.io/badge/PORTFOLIO-A58B75?style=for-the-badge)](https://okemena-olori.github.io/Ewhoma-Olori-Portfolio/) [![LINKEDIN](https://img.shields.io/badge/LINKEDIN-22201D?style=for-the-badge)](https://www.linkedin.com/in/okemena-olori/) [![EMAIL](https://img.shields.io/badge/EMAIL-F7F4EF?style=for-the-badge&labelColor=F7F4EF&color=F7F4EF)](mailto:oloriomena@gmail.com)
 
 ## About Me
 
