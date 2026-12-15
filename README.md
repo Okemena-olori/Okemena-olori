@@ -2,8 +2,6 @@
 
 **Business Analytics & AI Master's Student | Data Visualization | Business Analysis | Project Management**
 
-Hi, I'm Mena.
-
 My journey hasn't followed a straight line, and I think that's what makes it interesting. I started in customer service, spent seven years in aviation as a flight attendant, and eventually found my way into project management and business analysis. Today, I'm pursuing a Master's in Business Analytics and Artificial Intelligence at Ontario Tech University.
 
 Although these experiences may seem different, each one has shaped how I see the world. I've learned to listen, ask questions, understand different perspectives, and find ways to make things work better.
