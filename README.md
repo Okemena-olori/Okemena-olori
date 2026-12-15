@@ -4,21 +4,11 @@
 
 Master of Business Analytics and Artificial Intelligence student at Ontario Tech University, exploring how data, AI, and technology can transform business challenges into meaningful insights and practical solutions.
 
-<p align="center">
-  <a href="https://okemena-olori.github.io/">
-    <img src="https://img.shields.io/badge/PORTFOLIO-A58B75?style=for-the-badge&labelColor=A58B75&color=A58B75" alt="Portfolio">
-  </a>
-  <a href="https://www.linkedin.com/in/okemena-olori/">
-    <img src="https://img.shields.io/badge/LINKEDIN-22201D?style=for-the-badge&labelColor=22201D&color=22201D" alt="LinkedIn">
-  </a>
-  <a href="mailto:oloriomena@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-F7F4EF?style=for-the-badge&labelColor=F7F4EF&color=F7F4EF" alt="Email">
-  </a>
-</p>
+[![PORTFOLIO](https://img.shields.io/badge/PORTFOLIO-A58B75?style=for-the-badge)](https://okemena-olori.github.io/) [![LINKEDIN](https://img.shields.io/badge/LINKEDIN-22201D?style=for-the-badge)](https://www.linkedin.com/in/okemena-olori/) [![EMAIL](https://img.shields.io/badge/EMAIL-F7F4EF?style=for-the-badge&labelColor=F7F4EF&color=F7F4EF)](mailto:oloriomena@gmail.com)
 
 ## About Me
 
-I bring experience across customer service, aviation, project management, and business analysis. I am now building on that foundation through business analytics and artificial intelligence, with a focus on using data to understand problems, communicate insights and support better decisions.
+I bring experience across customer service, aviation, project management, and business analysis. I am now building on that foundation through business analytics and artificial intelligence, with a focus on using data to understand problems, communicate insights, and support better decisions.
 
 ## Featured Works
 
