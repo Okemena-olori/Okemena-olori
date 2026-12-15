@@ -2,7 +2,17 @@
 
 **Business Analytics & AI Master's Student | Data Visualization | Business Analysis | Project Management**
 
-Master of Business Analytics and Artificial Intelligence student at Ontario Tech University, exploring how data, AI, and technology can transform business challenges into meaningful insights and practical solutions.
+Hi, I'm Mena.
+
+My journey hasn't followed a straight line, and I think that's what makes it interesting. I started in customer service, spent seven years in aviation as a flight attendant, and eventually found my way into project management and business analysis. Today, I'm pursuing a Master's in Business Analytics and Artificial Intelligence at Ontario Tech University.
+
+Although these experiences may seem different, each one has shaped how I see the world. I've learned to listen, ask questions, understand different perspectives, and find ways to make things work better.
+
+That curiosity now finds its expression in data. I enjoy exploring information, uncovering patterns, and turning complex ideas into stories people can actually understand and use.
+
+For me, data is more than numbers and charts. It's about the people behind the numbers, the questions we ask, and the decisions we make with what we discover.
+
+I'm here to keep learning, experimenting, and finding meaningful ways to connect data, technology, and people.
 
 [![PORTFOLIO](https://img.shields.io/badge/PORTFOLIO-A58B75?style=for-the-badge)](https://okemena-olori.github.io/Ewhoma-Olori-Portfolio/) [![LINKEDIN](https://img.shields.io/badge/LINKEDIN-22201D?style=for-the-badge)](https://www.linkedin.com/in/okemena-olori/) [![EMAIL](https://img.shields.io/badge/EMAIL-F7F4EF?style=for-the-badge&labelColor=F7F4EF&color=F7F4EF)](mailto:oloriomena@gmail.com)
 
