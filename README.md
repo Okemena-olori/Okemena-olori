@@ -2,7 +2,7 @@
 
 **Business Analytics | Artificial Intelligence | Data Visualization**
 
-Master's of Business Analytics & AI, Ontario Tech University | Open to Data and AI roles 
+Master's of Business Analytics & AI, Ontario Tech University | Open to Summer 2027 Internship Opportunities in Data and AI.
 
 [![PORTFOLIO](https://img.shields.io/badge/PORTFOLIO-A58B75?style=for-the-badge)](https://okemena-olori.github.io/Ewhoma-Olori-Portfolio/) [![LINKEDIN](https://img.shields.io/badge/LINKEDIN-22201D?style=for-the-badge)](https://www.linkedin.com/in/okemena-olori/) [![EMAIL](https://img.shields.io/badge/EMAIL-F7F4EF?style=for-the-badge&labelColor=F7F4EF&color=F7F4EF)](mailto:oloriomena@gmail.com)
 
