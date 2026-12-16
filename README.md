@@ -1,22 +1,22 @@
 # Ewhoma Okemena Olori
 
-**Business Analytics & AI Master's Student | Data Visualization | Business Analysis | Project Management**
+**Business Analytics | Artificial Intelligence | Data Visualization**
 
-My journey hasn't followed a straight line, and I think that's what makes it interesting. I started in customer service, spent seven years in aviation as a flight attendant, and eventually found my way into project management and business analysis. Today, I'm pursuing a Master's in Business Analytics and Artificial Intelligence at Ontario Tech University.
-
-Although these experiences may seem different, each one has shaped how I see the world. I've learned to listen, ask questions, understand different perspectives, and find ways to make things work better.
-
-That curiosity now finds its expression in data. I enjoy exploring information, uncovering patterns, and turning complex ideas into stories people can actually understand and use.
-
-For me, data is more than numbers and charts. It's about the people behind the numbers, the questions we ask, and the decisions we make with what we discover.
-
-I'm here to keep learning, experimenting, and finding meaningful ways to connect data, technology, and people.
+Master's of Business Analytics & AI, Ontario Tech University | Open to Data and AI roles 
 
 [![PORTFOLIO](https://img.shields.io/badge/PORTFOLIO-A58B75?style=for-the-badge)](https://okemena-olori.github.io/Ewhoma-Olori-Portfolio/) [![LINKEDIN](https://img.shields.io/badge/LINKEDIN-22201D?style=for-the-badge)](https://www.linkedin.com/in/okemena-olori/) [![EMAIL](https://img.shields.io/badge/EMAIL-F7F4EF?style=for-the-badge&labelColor=F7F4EF&color=F7F4EF)](mailto:oloriomena@gmail.com)
 
 ## About Me
 
-I bring experience across customer service, aviation, project management, and business analysis. I am now building on that foundation through business analytics and artificial intelligence, with a focus on using data to understand problems, communicate insights, and support better decisions.
+My journey hasn't followed a straight line, and I think that's what makes it interesting. I started in customer service, spent seven years in aviation as a flight attendant, and eventually found my way into project management and business analysis. Today, I'm pursuing a Master's in Business Analytics and Artificial Intelligence at Ontario Tech University.
+
+Each chapter has shaped how I see the world. I've learned to listen, ask questions, understand different perspectives, and find ways to make things work better.
+
+Today, I bring that perspective into data. I enjoy exploring information, uncovering patterns, and turning complex ideas into stories people can understand and use.
+
+For me, data is more than numbers and charts. It's about the people behind the numbers, the questions we ask, and the decisions we make with what we discover.
+
+I'm here to keep learning, experimenting, and finding meaningful ways to connect data, technology, and people.
 
 ## Featured Works
 
